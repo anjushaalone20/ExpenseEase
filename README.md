@@ -145,7 +145,33 @@ _Complete this section yourself, using only what you actually did. Use this temp
 - Final outcome:
 
 ## Screenshots
-_Add screenshots of: landing, login, dashboard, transactions, add/edit form, budget, analytics, profile, mobile view._
+
+### 1. Register
+![Register](screenshots/01-register.png)
+
+### 2. Login
+![Login](screenshots/02-login.png)
+
+### 3. Dashboard Overview
+![Dashboard Overview](screenshots/03-dashboard-overview.png)
+
+### 4. Dashboard – Recent Transactions
+![Dashboard Recent Transactions](screenshots/04-dashboard-recent-transactions.png)
+
+### 5. Add Transaction
+![Add Transaction](screenshots/05-add-transaction.png)
+
+### 6. Add Transaction Entry
+![Add Transaction Entry](screenshots/06-add-transaction-entry.jpg)
+
+### 7. Budget
+![Budget](screenshots/07-budget.png)
+
+### 8. Analytics Overview
+![Analytics Overview](screenshots/08-analytics-overview.png)
+
+### 9. Analytics – Category Breakdown
+![Analytics Category Breakdown](screenshots/09-analytics-breakdown.png)
 
 ## Known limitations
 - No password reset or email verification.
